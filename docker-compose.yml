@@ -1,0 +1,26 @@
+services:
+  mongo:
+    image: mongo:8
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+
+  api:
+    build: ./api
+    depends_on: [mongo]
+    environment:
+      PORT: 4000
+      MONGODB_URI: mongodb://mongo:27017/bookwell
+      JWT_SECRET: ${JWT_SECRET:-change-me-to-a-long-random-string}
+      CORS_ORIGIN: http://localhost:4200
+    ports:
+      - '4000:4000'
+
+  web:
+    build: ./web
+    depends_on: [api]
+    ports:
+      - '4200:80'
+
+volumes:
+  mongo-data:
