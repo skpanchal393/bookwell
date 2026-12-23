@@ -5,6 +5,7 @@ Online appointment booking for clinics, salons and studios, built on the **MEAN 
 Customers pick a service, a staff member and a free time slot; staff approve and complete bookings;
 admins manage services and see how the business is doing.
 
+[![CI](https://github.com/skpanchal393/bookwell/actions/workflows/ci.yml/badge.svg)](https://github.com/skpanchal393/bookwell/actions/workflows/ci.yml)
 ![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-8-47A248?logo=mongodb&logoColor=white)
