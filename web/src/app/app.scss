@@ -1,0 +1,52 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.brand {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--primary);
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  a {
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    &.active,
+    &:hover {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+  }
+}
+.session {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+main.with-topbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+@media (max-width: 640px) {
+  .topbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .who {
+    display: none;
+  }
+}
